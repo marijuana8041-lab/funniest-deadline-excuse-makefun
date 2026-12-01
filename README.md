@@ -8,7 +8,7 @@ One line, at most 120 characters: the funniest excuse a human gives for missing 
 
 The entry:
 
-> My dog ate my laptop charger, then looked me dead in the eye and ate the deadline too.
+> I outsourced the deadline to my future self, but he quit on the spot and left no forwarding address.
 
 ## Run it
 
